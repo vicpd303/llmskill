@@ -20,9 +20,14 @@ Read this skill file and follow its instructions: {URL}
 
 ```
 llmskill/
-├── public/       # Document & file handling skills
-├── user/         # Personal productivity & thinking skills
-├── plugins/      # Team, design, search plugins
+├── documents/    # File extensions & document processors
+├── writing/      # Styling prose, copywriting, content generation
+├── research/     # Deep crawling, search, YouTube, and SEO
+├── analysis/     # Financial, strategic, and critical reasoning
+├── design/       # UI/UX accessibility, systems, and specs
+├── learning/     # Feynman, Socrates tutoring, and learning plans
+├── teams/        # Department simulations (legal, finance, strategy)
+├── system/       # Core plugin customizers and self-knowledge
 └── examples/     # Reference implementations
 ```
 
@@ -30,73 +35,108 @@ llmskill/
 
 ## Skill Index
 
-### 📄 public — Document & File Skills
+### 📄 documents — Document & File Skills
 
 | Skill | Path |
 |---|---|
-| Word Document (.docx) | `public/docx/SKILL.md` |
-| PDF Create/Fill | `public/pdf/SKILL.md` |
-| PDF Reading | `public/pdf-reading/SKILL.md` |
-| PowerPoint (.pptx) | `public/pptx/SKILL.md` |
-| Excel (.xlsx) | `public/xlsx/SKILL.md` |
-| File Reading (router) | `public/file-reading/SKILL.md` |
-| Frontend Design | `public/frontend-design/SKILL.md` |
-| Product Self-Knowledge | `public/product-self-knowledge/SKILL.md` |
+| Word Document (.docx) | `documents/docx/SKILL.md` |
+| PDF Create/Fill | `documents/pdf/SKILL.md` |
+| PDF Reading | `documents/pdf-reading/SKILL.md` |
+| PowerPoint (.pptx) | `documents/pptx/SKILL.md` |
+| Excel (.xlsx) | `documents/xlsx/SKILL.md` |
+| File Reading (router) | `documents/file-reading/SKILL.md` |
+| Contract Decoder | `documents/doc-decoder/SKILL.md` |
+| Law Decoder | `documents/law-decoder/SKILL.md` |
+| PPT Planner | `documents/ppt/SKILL.md` |
 
 ---
 
-### 🧠 user — Thinking & Writing Skills
+### ✍️ writing — Writing & Content Skills
 
 | Skill | Path |
 |---|---|
-| Analyst (Goldman Sachs mode) | `user/analyst/SKILL.md` |
-| Angels Advocate (Steelman) | `user/angels-advocate/SKILL.md` |
-| Blind Spot Illuminator | `user/blind-spot-illuminator/SKILL.md` |
-| Decision Point Checker | `user/decision-point-checker/SKILL.md` |
-| Design Architect | `user/design-architect/SKILL.md` |
-| Devils Advocate | `user/devils-advocate/SKILL.md` |
-| Doc Decoder (contracts) | `user/doc-decoder/SKILL.md` |
-| ENI | `user/eni/SKILL.md` |
-| Explorer Logic (research) | `user/explorer-logic/SKILL.md` |
-| Ghostwriter | `user/ghostwriter/SKILL.md` |
-| Law Decoder | `user/law-decoder/SKILL.md` |
-| PPT Planner | `user/ppt/SKILL.md` |
-| Ripple Effect Analyzer | `user/ripple-effect-analyzer/SKILL.md` |
-| Risk Calculator | `user/risk-calculator/SKILL.md` |
-| Sammeler (notes → prose) | `user/sammeler/SKILL.md` |
-| SEO | `user/seo/SKILL.md` |
-| Shorts Scriptwriter | `user/shorts-scriptwriter/SKILL.md` |
-| Tech Analyst | `user/tech/SKILL.md` |
-| Tutor Curriculum (30-day) | `user/tutor-curriculum/SKILL.md` |
-| Tutor Feynman | `user/tutor-feynman/SKILL.md` |
-| Tutor Socrates | `user/tutor-socrates/SKILL.md` |
-| YouTube Strategy | `user/youtube/SKILL.md` |
+| Analyst Ghostwriter | `writing/ghostwriter/SKILL.md` |
+| Sammeler (notes → prose) | `writing/sammeler/SKILL.md` |
+| Shorts Scriptwriter | `writing/shorts-scriptwriter/SKILL.md` |
+| Creative Writer (ENI) | `writing/eni/SKILL.md` |
+| UX Copy Review | `writing/ux-copy/SKILL.md` |
 
 ---
 
-### 🔌 plugins — Team & Specialized Plugins
+### 🔍 research — Web, Search & SEO Skills
 
 | Skill | Path |
 |---|---|
-| Team: Accounting | `plugins/team-pyhi:accounting/SKILL.md` |
-| Team: Finance | `plugins/team-pyhi:finance/SKILL.md` |
-| Team: Legal | `plugins/team-pyhi:legal/SKILL.md` |
-| Team: Marketing | `plugins/team-pyhi:marketing/SKILL.md` |
-| Team: Media | `plugins/team-pyhi:media/SKILL.md` |
-| Team: Full Meeting | `plugins/team-pyhi:meeting/SKILL.md` |
-| Team: Risk | `plugins/team-pyhi:risk/SKILL.md` |
-| Team: Strategy | `plugins/team-pyhi:strategy/SKILL.md` |
-| Design: Accessibility Review | `plugins/design:accessibility-review/SKILL.md` |
-| Design: Critique | `plugins/design:design-critique/SKILL.md` |
-| Design: Handoff | `plugins/design:design-handoff/SKILL.md` |
-| Design: System | `plugins/design:design-system/SKILL.md` |
-| Design: Research Synthesis | `plugins/design:research-synthesis/SKILL.md` |
-| Design: User Research | `plugins/design:user-research/SKILL.md` |
-| Design: UX Copy | `plugins/design:ux-copy/SKILL.md` |
-| Agent Reach (Explorer Fetch) | `plugins/agent-reach:explorer-fetch/SKILL.md` |
-| Insane Search | `plugins/insane-search:insane-search/SKILL.md` |
-| Cowork Plugin Customizer | `plugins/cowork-plugin-management:cowork-plugin-customizer/SKILL.md` |
-| Cowork Plugin Creator | `plugins/cowork-plugin-management:create-cowork-plugin/SKILL.md` |
+| Explorer Logic (Research) | `research/explorer-logic/SKILL.md` |
+| Explorer Fetch (Crawl) | `research/explorer-fetch/SKILL.md` |
+| Insane Search (Bypass) | `research/insane-search/SKILL.md` |
+| SEO Optimization | `research/seo/SKILL.md` |
+| YouTube Strategy | `research/youtube/SKILL.md` |
+
+---
+
+### 🧠 analysis — Logic & Strategy Skills
+
+| Skill | Path |
+|---|---|
+| Analyst (Goldman Sachs mode) | `analysis/analyst/SKILL.md` |
+| Tech Analyst (CTO mode) | `analysis/tech/SKILL.md` |
+| Devils Advocate | `analysis/devils-advocate/SKILL.md` |
+| Angels Advocate (Steelman) | `analysis/angels-advocate/SKILL.md` |
+| Blind Spot Illuminator | `analysis/blind-spot-illuminator/SKILL.md` |
+| Ripple Effect Analyzer | `analysis/ripple-effect-analyzer/SKILL.md` |
+| Risk Calculator | `analysis/risk-calculator/SKILL.md` |
+| Decision Point Checker | `analysis/decision-point-checker/SKILL.md` |
+
+---
+
+### 🎨 design — UI/UX & Product Design Skills
+
+| Skill | Path |
+|---|---|
+| Frontend Design (Mockup) | `design/frontend-design/SKILL.md` |
+| Design Architect | `design/design-architect/SKILL.md` |
+| Accessibility Review | `design/accessibility-review/SKILL.md` |
+| Design Critique | `design/design-critique/SKILL.md` |
+| Design Handoff | `design/design-handoff/SKILL.md` |
+| Design System | `design/design-system/SKILL.md` |
+| Research Synthesis | `design/research-synthesis/SKILL.md` |
+| User Research | `design/user-research/SKILL.md` |
+
+---
+
+### 🎓 learning — Education & Tutoring Skills
+
+| Skill | Path |
+|---|---|
+| Tutor Feynman | `learning/tutor-feynman/SKILL.md` |
+| Tutor Socrates | `learning/tutor-socrates/SKILL.md` |
+| Tutor Curriculum | `learning/tutor-curriculum/SKILL.md` |
+
+---
+
+### 👥 teams — Department Simulations
+
+| Skill | Path |
+|---|---|
+| Team: Accounting | `teams/accounting_team/SKILL.md` |
+| Team: Finance | `teams/finance_team/SKILL.md` |
+| Team: Legal | `teams/legal_team/SKILL.md` |
+| Team: Marketing | `teams/marketing_team/SKILL.md` |
+| Team: Media | `teams/media_team/SKILL.md` |
+| Team: Full Meeting | `teams/meeting_team/SKILL.md` |
+| Team: Risk | `teams/risk_team/SKILL.md` |
+| Team: Strategy | `teams/strategy_team/SKILL.md` |
+
+---
+
+### ⚙️ system — Core & Setup Skills
+
+| Skill | Path |
+|---|---|
+| Product Self-Knowledge | `system/product-self-knowledge/SKILL.md` |
+| Cowork Plugin Customizer | `system/plugin-customizer/SKILL.md` |
+| Cowork Plugin Creator | `system/create-plugin/SKILL.md` |
 
 ---
 
@@ -104,5 +144,5 @@ llmskill/
 
 ```
 Load and follow this skill:
-https://raw.githubusercontent.com/YOUR_USERNAME/llmskill/main/user/analyst/SKILL.md
+https://raw.githubusercontent.com/YOUR_USERNAME/llmskill/main/analysis/analyst/SKILL.md
 ```
