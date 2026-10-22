@@ -1,0 +1,4 @@
+interface:
+  display_name: "mirae"
+  short_description: "프리미어 강조자막 문구·스타일·부분 서식·등장 모션 적용"
+  default_prompt: "$mirae 스킬로 선택한 자막에 강조 스타일과 등장 애니메이션을 적용해줘."

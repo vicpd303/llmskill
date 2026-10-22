@@ -1,0 +1,4 @@
+interface:
+  display_name: "jinwoo"
+  short_description: "누적 피드백 기반 한국어 영상·자막 검수와 고민별 편집안 작성"
+  default_prompt: "$jinwoo로 이 영상과 자막을 검수하고, 고민별 구성과 타임코드별 수정안을 정리해줘."

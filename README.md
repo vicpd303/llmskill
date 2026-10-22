@@ -1,5 +1,17 @@
 # llmskill
 
+## Current installed skills — 2026-10-23
+
+The full local snapshot contains **804 skill definition files** and their supporting files. Existing categorized skills below remain available.
+
+- [Browse all installed skills](installed/INDEX.md)
+- [Codex user and system skills](installed/codex) — 713 skill files
+- [Agent skills](installed/agents) — 2 skill files
+- [Plugin skills, grouped by provider and version](installed/plugins) — 89 skill files
+- [File inventory and SHA-256 checksums](installed/manifest.json)
+
+---
+
 Multi-LLM skill repository. Each skill is a self-contained `SKILL.md` file.
 
 ## How to use
@@ -8,7 +20,7 @@ Any LLM with file/URL access can load a skill:
 
 ```
 # Via GitHub Raw URL
-https://raw.githubusercontent.com/YOUR_USERNAME/llmskill/main/{category}/{skill-name}/SKILL.md
+https://raw.githubusercontent.com/vicpd303/llmskill/main/{category}/{skill-name}/SKILL.md
 
 # Prompt pattern
 Read this skill file and follow its instructions: {URL}
@@ -144,5 +156,5 @@ llmskill/
 
 ```
 Load and follow this skill:
-https://raw.githubusercontent.com/YOUR_USERNAME/llmskill/main/analysis/analyst/SKILL.md
+https://raw.githubusercontent.com/vicpd303/llmskill/main/analysis/analyst/SKILL.md
 ```
